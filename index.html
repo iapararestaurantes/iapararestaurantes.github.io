@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoja de escandallo gratis con merma | IA para Restaurantes</title>
+<meta name="description" content="Plantilla gratis de escandallo con merma, food cost y precio de venta mínimo con IVA. Y cómo pasar los precios del albarán con IA gratis.">
+<style>
+  :root{--ink:#1c1c20;--orange:#f0781e;--cream:#f6f1e9;--grey:#6e6e76;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55;font-size:17px}
+  .wrap{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+  .brand{font-weight:800;font-size:15px;letter-spacing:.02em}
+  .brand span{color:var(--orange)}
+  h1{font-size:clamp(30px,6vw,44px);line-height:1.1;margin:28px 0 12px;font-weight:900}
+  h2{font-size:24px;margin:40px 0 12px;font-weight:850}
+  .lead{font-size:19px;color:#3a3a40;margin:0 0 22px}
+  .btn{display:inline-block;background:var(--orange);color:#fff;text-decoration:none;font-weight:800;padding:16px 24px;border-radius:14px;font-size:18px}
+  .btn.alt{background:var(--ink)}
+  .btns{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 6px}
+  .small{font-size:14px;color:var(--grey)}
+  .card{background:var(--card);border-radius:18px;padding:22px 24px;margin:16px 0;box-shadow:0 2px 14px rgba(0,0,0,.06)}
+  .dark{background:var(--ink);color:#fff}
+  .dark .small{color:#c8c8cf}
+  ul,ol{padding-left:22px;margin:8px 0}
+  li{margin:6px 0}
+  .formula{font-weight:800;background:#fff3e8;border-radius:10px;padding:10px 14px;display:block;margin:8px 0}
+  .prompt{background:#f2f2f4;border-left:4px solid var(--orange);padding:12px 14px;border-radius:8px;font-size:15px;white-space:pre-wrap}
+  .offer{display:grid;gap:14px;grid-template-columns:1fr}
+  @media(min-width:640px){.offer{grid-template-columns:1fr 1fr}}
+  .tag{display:inline-block;background:var(--orange);color:#fff;font-weight:800;font-size:13px;padding:3px 10px;border-radius:999px}
+  .price{font-size:26px;font-weight:900;margin:6px 0}
+  .code{font-weight:900;color:var(--orange)}
+  footer{margin-top:48px;font-size:14px;color:var(--grey)}
+  a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">IA para <span>Restaurantes</span></div>
+
+  <h1>Hoja de escandallo gratis, con la merma incluida</h1>
+  <p class="lead">Sabrás lo que te cuesta de verdad cada ración y el precio mínimo al que tienes que venderla. Sin registrarte y sin dejar tu correo.</p>
+  <div class="btns">
+    <a class="btn" href="escandallo_gratis_IA_para_Restaurantes.xlsx" download>Descargar la hoja gratis (.xlsx)</a>
+  </div>
+  <p class="small">Funciona en Excel, LibreOffice y Google Sheets (en Google Drive: Nuevo → Subir archivo y ábrela con Hojas de cálculo). Viene con un ejemplo con datos inventados para que veas cómo se rellena.</p>
+
+  <h2>Qué hace la hoja</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Escandallo de un plato:</strong> pones cada ingrediente con la cantidad limpia que lleva la receta, su precio de compra y su merma. Te calcula cuánto tienes que comprar y lo que cuesta.</li>
+      <li><strong>Precio mínimo de venta</strong> sin IVA y con IVA, para el food cost que tú elijas.</li>
+      <li><strong>Comprueba tu precio de carta:</strong> te dice tu food cost real, tu margen por ración y si estás perdiendo margen.</li>
+      <li><strong>Calculadora de merma:</strong> pesas antes y después de limpiar y te da el % y el coste real del kilo limpio.</li>
+    </ul>
+  </div>
+
+  <h2>Las dos cuentas que importan</h2>
+  <div class="card">
+    <p>Pagas el kilo en bruto, pero sirves el kilo limpio. Ejemplo con cifras inventadas: tomate a 1,35 €/kg; de 1 kg salen 0,90 kg limpios.</p>
+    <span class="formula">Coste real = 1,35 € ÷ 0,90 = 1,50 € el kilo limpio</span>
+    <p>Si una ración te cuesta 1,00 € y quieres que la materia prima sea el 30 % del precio sin IVA:</p>
+    <span class="formula">1,00 € ÷ 0,30 = 3,33 € sin IVA → × 1,10 (IVA 10 %) = 3,67 €</span>
+    <p class="small">IVA del 10 % para servicios de restaurante en España (Agencia Tributaria, tipos de IVA 2026). Si estás en otro país, cambia el IVA en la hoja.</p>
+  </div>
+
+  <h2>Pasa los precios del albarán con IA gratis</h2>
+  <div class="card">
+    <ol>
+      <li>Haz una foto al albarán.</li>
+      <li>Súbela a <a href="https://gemini.google.com" rel="noopener">Gemini</a> (gratis) o a ChatGPT gratis y pega esta instrucción:</li>
+    </ol>
+    <div class="prompt">Pasa este albarán a una tabla con estas columnas: producto, cantidad, unidad (kg, l o ud), precio por unidad sin IVA. Si un precio es por caja, divídelo entre los kilos o unidades de la caja y dime que lo has hecho. No inventes nada: si no se lee un número, escribe ILEGIBLE.</div>
+    <p><strong>Revisa siempre la tabla contra el albarán.</strong> La IA puede leer mal un número, y un precio mal leído descuadra todo el escandallo. No subas documentos con datos personales de clientes.</p>
+  </div>
+
+  <h2>¿Quieres que la hoja se actualice sola?</h2>
+  <p>Estamos preparando dos versiones de pago. <strong>Aún no se venden</strong>: primero queremos saber si te sirven.</p>
+  <div class="offer">
+    <div class="card dark">
+      <span class="tag">PRÓXIMAMENTE</span>
+      <h3>Kit «Costes al día con IA»</h3>
+      <div class="price">29 € <span class="small">precio previsto, pago único</span></div>
+      <p>Haces una foto al albarán, la IA gratuita de Google pasa los precios a la hoja y tus escandallos se recalculan. Te avisa de los platos que pierden margen.</p>
+      <p>¿Te interesa? Comenta <span class="code">KIT</span></p>
+    </div>
+    <div class="card dark">
+      <span class="tag">PRÓXIMAMENTE</span>
+      <h3>«Te lo monto»</h3>
+      <div class="price">149 € <span class="small">precio previsto, pago único</span></div>
+      <p>Nos mandas fotos de tus albaranes y tu carta y te dejamos la hoja montada con tus platos en tu Google Drive. 100 % online.</p>
+      <p>¿Te interesa? Comenta <span class="code">MONTAJE</span></p>
+    </div>
+  </div>
+  <p>Escríbelo en un comentario de <a href="https://www.youtube.com/@IAparaTuRestaurante" rel="noopener">nuestro canal de YouTube</a> o por mensaje en Instagram. Cuando esté listo, avisamos primero a quien lo haya pedido. <strong>No pedimos correo ni datos.</strong></p>
+
+  <h2>Aprende a hacerlo con IA gratis</h2>
+  <div class="card">
+    <p>Cada semana, un vídeo práctico para restaurantes: albaranes, escandallos, alérgenos, reseñas, turnos. Todo con herramientas gratis.</p>
+    <a class="btn alt" href="https://www.youtube.com/@IAparaTuRestaurante" rel="noopener">Ver el canal en YouTube</a>
+  </div>
+
+  <footer>
+    <h2 style="font-size:18px;color:var(--ink)">Privacidad</h2>
+    <p>Esta página no usa cookies propias, ni formularios, ni analítica, y no recoge datos personales. Para descargar la hoja no tienes que registrarte. Si nos escribes en YouTube o Instagram, tu mensaje lo tratan esas plataformas según sus propias políticas; solo lo usamos para contestarte y para contar cuántas personas se interesan por las versiones de pago, sin guardar tus datos fuera de la plataforma.</p>
+    <p>Los enlaces a Google Sheets, Google Drive, YouTube, Gemini y ChatGPT llevan a servicios de terceros con sus propias condiciones.</p>
+    <p>Hoja gratuita, sin garantía: comprueba los resultados con tus números antes de cambiar precios. Los ejemplos usan datos inventados.</p>
+    <p>© 2026 IA para Restaurantes</p>
+  </footer>
+</div>
+</body>
+</html>
